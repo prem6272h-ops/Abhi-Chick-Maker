@@ -1,0 +1,11 @@
+ABHI CHICK MAKER - WEBSITE UPDATE
+
+- Updated the shared site theme to a clean blue palette.
+- Added a Shop by room & need collection section to the homepage.
+- Added a real-installation gallery using all 30 images from the second uploaded ZIP.
+- Existing deals, categories, best sellers, new arrivals, benefits, ordering steps, reviews and contact sections are retained.
+- Product photo assets are in /images/customer-work-01.jpg through customer-work-30.jpg.
+
+Open index.html to preview locally. This is a static exported website package; existing checkout/cart logic and backend integrations have not been replaced.
+
+- Replaced the header monogram/text branding with the supplied official ABHI CHICK MAKER logo on all HTML pages; added logo asset and favicon updates where present.
